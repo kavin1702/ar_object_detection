@@ -1,0 +1,22 @@
+{
+  "fasteners": [
+    {
+      "name": "Hex Bolt M8x30",
+      "type": "bolt",
+      "size": "M8",
+      "length": 30,
+      "across_flats": 13
+    },
+    {
+      "name": "Washer M8",
+      "type": "washer",
+      "size": "M8"
+    },
+    {
+      "name": "Hex Nut M8",
+      "type": "nut",
+      "size": "M8",
+      "across_flats": 13
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "size_mm": [
+    120,
+    80,
+    10
+  ],
+  "holes": [
+    {
+      "type": "through",
+      "diameter": 8.0,
+      "depth": 10.0,
+      "centre_xy": [
+        -40,
+        20
+      ]
+    },
+    {
+      "type": "blind",
+      "diameter": 6.0,
+      "depth": 5.0,
+      "centre_xy": [
+        -40,
+        -20
+      ]
+    },
+    {
+      "type": "counterbore",
+      "diameter": 6.6,
+      "depth": 10.0,
+      "cbore_diameter": 11.0,
+      "cbore_depth": 4.0,
+      "centre_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "type": "countersink",
+      "diameter": 5.5,
+      "depth": 10.0,
+      "csk_diameter": 10.0,
+      "csk_angle": 90,
+      "centre_xy": [
+        40,
+        0
+      ]
+    }
+  ]
+}
